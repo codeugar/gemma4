@@ -121,6 +121,18 @@ Yes, Gemma 4 supports over 140 languages including Chinese. For Chinese-heavy wo
 
 Gemma 4 supports 140+ languages, with particularly strong performance in English and European languages. It handles multilingual tasks including translation, summarization, and conversation across all supported languages.
 
+## Gemma 4 Timeline: From Leak to Phenomenon
+
+<p align="center">
+  <img src="assets/gemma-timeline.png" alt="Gemma Model Family Evolution Timeline" width="800">
+</p>
+
+A comprehensive deep dive into Gemma 4 — covering the full Gemma series evolution, the "significant-otter" leak, architecture innovations, benchmark breakthroughs, day-one ecosystem coverage, and community reception.
+
+**[Read the full timeline →](TIMELINE.md)**
+
+Available in 12 languages: [English](TIMELINE.md) | [Español](TIMELINE.es.md) | [Português](TIMELINE.pt.md) | [日本語](TIMELINE.ja.md) | [한국어](TIMELINE.ko.md) | [Deutsch](TIMELINE.de.md) | [Français](TIMELINE.fr.md) | [Türkçe](TIMELINE.tr.md) | [繁體中文](TIMELINE.zh-TW.md) | [简体中文](TIMELINE.zh-CN.md) | [Русский](TIMELINE.ru.md) | [العربية](TIMELINE.ar.md)
+
 ## Links
 
 - **[Gemma4 Tools — Free Online Platform](https://gemma4.run)** — Use Gemma 4 models free, no signup
